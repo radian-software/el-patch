@@ -3,7 +3,7 @@
 All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog].
 
-## Unreleased
+## 3.1.2 (released 2026-12-09)
 ### Bugs fixed
 * The autoloading logic was a bit wrong and would lead to `el-patch`
   itself being loaded, just from activating the autoloads. This has
